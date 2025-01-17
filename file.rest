@@ -1,3 +1,0 @@
-test include file
-
-http:://plantuml::config/secrets.yml [">]  
